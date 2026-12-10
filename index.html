@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATTACCO HACKER ALLA GAZZETTA: Sospetti sul Vicinato FC, spunta il video nel bunker Belzona</title>
+    
+    <!-- Anteprima per WhatsApp e Social -->
+    <meta property="og:site_name" content="La Gazzetta dello Sport">
+    <meta property="og:url" content="https://aleausili.github.io/attacco-hacker-gazzetta/">
+    <meta property="og:title" content="CLAMOROSO: Attacco hacker alla Gazzetta! Rubati i file dell'inchiesta su Dinkleberg">
+    <meta property="og:description" content="Ecco perché settimana scorsa non è uscito l'articolo. L'hacker visto fuggire in auto con Dinkleberg. Vicinato FC vince 1-0 con 0 gol subiti. John Football: 'Non ci lasceremo intimorire'.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/AleAusili/attacco-hacker-gazzetta/refs/heads/main/hacker.jpg">
+    <meta property="og:type" content="article">
+
+    <style>
+        :root {
+            --gazzetta-pink: #fad6df;
+            --gazzetta-red: #e32219;
+            --gazzetta-dark: #111111;
+            --text-main: #222222;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--gazzetta-pink);
+            color: var(--text-main);
+        }
+
+        header {
+            background-color: var(--gazzetta-pink);
+            border-bottom: 5px solid var(--gazzetta-red);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .logo {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 45px;
+            font-weight: bold;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        .logo span { color: var(--gazzetta-red); }
+
+        .breaking-banner {
+            background-color: var(--gazzetta-red);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            text-transform: uppercase;
+            animation: flash 1.2s infinite;
+        }
+
+        @keyframes flash {
+            0% { background-color: var(--gazzetta-red); }
+            50% { background-color: #111111; }
+            100% { background-color: var(--gazzetta-red); }
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .category {
+            color: var(--gazzetta-red);
+            font-weight: 900;
+            text-transform: uppercase;
+            font-size: 16px;
+            margin-bottom: 10px;
+            display: block;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 1.05;
+            margin: 0 0 20px 0;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: #444;
+            margin-bottom: 25px;
+            font-weight: normal;
+            border-left: 4px solid var(--gazzetta-red);
+            padding-left: 15px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 450px;
+            background-image: url('https://raw.githubusercontent.com/AleAusili/attacco-hacker-gazzetta/refs/heads/main/hacker.jpg');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 30px;
+            border: 2px solid var(--gazzetta-dark);
+        }
+
+        .content p {
+            font-size: 19px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .content h3 {
+            font-size: 24px;
+            color: var(--gazzetta-dark);
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--gazzetta-red);
+            padding-bottom: 5px;
+            margin-top: 35px;
+        }
+
+        .highlight { font-weight: bold; color: var(--gazzetta-red); }
+
+        .box-quote {
+            background-color: #f4f4f4;
+            border-left: 5px solid var(--gazzetta-red);
+            padding: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .meme-number {
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--gazzetta-dark);
+            background-color: yellow;
+            padding: 0 5px;
+        }
+
+        .video-evidence {
+            background-color: #111;
+            color: white;
+            padding: 25px;
+            margin: 35px 0 10px 0;
+            border: 4px solid var(--gazzetta-red);
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .video-evidence h4 {
+            color: #ffcc00;
+            font-size: 20px;
+            text-transform: uppercase;
+            margin: 0 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        .video-evidence video {
+            width: 100%;
+            max-width: 360px;
+            border: 2px solid #ffcc00;
+            border-radius: 4px;
+            background: black;
+        }
+
+        .video-caption {
+            font-size: 15px;
+            color: #ccc;
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+
+        .content ul li {
+            background-color: #fff5f7;
+            border-left: 5px solid var(--gazzetta-red);
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            font-size: 18px;
+            line-height: 1.5;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+        }
+
+        .related-news {
+            margin-top: 50px;
+            border-top: 4px solid var(--gazzetta-dark);
+            padding-top: 20px;
+        }
+
+        .related-news h3 {
+            font-size: 24px;
+            color: var(--gazzetta-red);
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .related-news ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .related-news li {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            transition: transform 0.2s ease;
+        }
+
+        .related-news li:last-child { border-bottom: none; }
+        .related-news li:hover { transform: translateX(6px); }
+
+        .related-news a {
+            text-decoration: none;
+            color: var(--gazzetta-dark);
+            font-size: 18px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .related-news a:hover { color: var(--gazzetta-red); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">La Gazzetta dello <span>Sport</span></h1>
+    </header>
+
+    <div class="breaking-banner">
+        🚨 ATTACCO HACKER ALLA SEDE DELLA GAZZETTA: RUBATI I FASCICOLI DELL'INCHIESTA SUL VICINATO FC 🚨
+    </div>
+
+    <div class="container">
+        <span class="category">Cronaca Giudiziaria & Fantacalcio - Edizione Straordinaria</span>
+        <h1>ATTACCO HACKER ALLA GAZZETTA: FUGGE IN AUTO CON DINKLEBERG! SPUNTA IL VIDEO NEL BUNKER BELZONA</h1>
+        <h2 class="subtitle">Svelato il mistero del silenzio stampa della scorsa settimana: violati i server di redazione e quelli di Briiaaaanoo per insabbiare le indagini. Intanto il Vicinato FC vince 1-0 con 0 gol subiti sbagliando tutta la formazione.</h2>
+        
+        <div class="hero-image"></div>
+
+        <div class="content">
+            <p><span class="highlight">MILANO</span> – Ora possiamo finalmente raccontare la verità. Se settimana scorsa le rotative della <em>Gazzetta dello Sport</em> sono rimaste mute e nessun articolo è stato pubblicato, non è stato per un guasto tecnico, ma per un <strong>gravissimo attacco hacker</strong> sferrato nel cuore della notte contro i nostri server centrali e quelli di <strong>Briiaaaanoo</strong>.</p>
+
+            <p>Secondo le prime ricostruzioni della Polizia Postale Fantacalcistica, i pirati informatici avevano un unico, precisissimo obiettivo: <strong>sottrarre e distruggere i dati riservati dell'inchiesta federale sul Vicinato FC</strong>, che ormai stringeva il cerchio attorno alla gestione opaca della Marchetti League.</p>
+
+            <h3>LA FUGA IN AUTO E IL LEGAME CON DINKLEBERG</h3>
+            <p>Il piano sembrava perfetto, ma un dettaglio ha incastrato i mandanti. Le telecamere di sorveglianza di via Rizzoli hanno ripreso un individuo sospetto — con codino, kefiah al collo e un portatile ancora acceso sotto braccio — uscire di corsa dal retro della redazione pochi secondi dopo il blackout dei server e <strong>saltare al volo dentro l'automobile di Matteo "Dinkleberg" Marchetti</strong>, che lo aspettava a motore acceso in doppia fila.</p>
+
+            <h3>L'ENNESIMO MISTERO SUL CAMPO: 0 GOL SUBITI E 1-0 SCULATO</h3>
+            <p>In mezzo a questo clima da thriller informatico, l'unica cosa certa — e francamente scandalosa — è ciò che è successo sul campo nella scorsa giornata. Nonostante una gestione tecnica a dir poco dilettantesca, <strong>il Vicinato FC ha subito ancora una volta ZERO gol</strong>, portando a casa un <strong>fortunatissimo 1-0</strong>.</p>
+            <p>Il dato che fa ribollire il sangue agli altri presidenti è la dinamica della vittoria: Dinkleberg ha <strong>sbagliato completamente la formazione</strong>, lasciando in panchina praticamente tutti i suoi giocatori da bonus. Eppure, per l'ennesima volta, gli avversari si sono sciolti davanti alla sua porta blindata. Un'anomalia statistica che, secondo gli analisti, ha una probabilità su <span class="meme-number">67</span> milioni di verificarsi senza aiuti esterni (o senza qualche chilo di resina Belzona spalmata sui pali).</p>
+
+            <h3>LA RISPOSTA DI JOHN FOOTBALL: "NON CI LASCEREMO INTIMORIRE"</h3>
+            <p>La reazione dei vertici della Lega non si è fatta attendere. Intervenuto in conferenza stampa straordinaria insieme all'Avvocato Gianfilippo Norma, il CEO Supremo <strong>John Football</strong> ha lanciato un messaggio chiarissimo al Vicinato FC:</p>
+
+            <div class="box-quote">
+                "Non ci lasceremo intimorire da tali metodi mafiosi e da attacchi hacker da scantinato. Possono anche rubare i server e nascondersi dietro i fusti di Belzona, ma abbiamo copie di backup di ogni singola irregolarità. L'inchiesta sul Vicinato FC va avanti più forte di prima e le sanzioni saranno esemplari: chiederemo 67 punti di penalizzazione." – Dott. John Football
+            </div>
+
+            <p>I server della Gazzetta sono ora tornati operativi sotto scorta militare. E come colpo di grazia finale, una talpa interna ci ha fatto pervenire il <strong>filmato esclusivo</strong> girato dentro il bunker segreto pieno di scatoloni Belzona: le prove che inchiodano Dinkleberg e il suo hacker sono qui sotto, davanti agli occhi di tutti.</p>
+
+            <div class="video-evidence">
+                <h4>🔴 VIDEO ESCLUSIVO: IL BUNKER BELZONA E LA RIVENDICAZIONE DELL'HACKER</h4>
+                <video controls playsinline>
+                    <source src="video_1.mp4" type="video/mp4">
+                    Il tuo browser non supporta il video.
+                </video>
+                <div class="video-caption">Le immagini acquisite agli atti: Dinkleberg nel magazzino Belzona mentre il suo complice blocca l'uscita dell'articolo.</div>
+            </div>
+        </div>
+
+        <!-- SEZIONE ULTIME NOTIZIE -->
+        <div class="related-news">
+            <h3>Leggi Anche - Archivi della Marchetti League</h3>
+            <ul>
+                <li><a href="https://aleausili.github.io/massacro-giornata-67/?v=67">🔥 MASSACRO IN LEGA: Malen ne fa 4, ONU e TAR sul 4-0 di Dinkleberg</a></li>
+                <li><a href="https://aleausili.github.io/scandalo-nvidia-dinkleberg/?v=67">📉 CRACK NVIDIA: Jensen Huang licenziato dopo l'accordo segreto con Dinkleberg</a></li>
+                <li><a href="https://aleausili.github.io/scandalo-marchetti-league/?v=67">🔴 BUSTARELLE AI CONQUISTADOR: Il video-prova acquisito da John Football</a></li>
+                <li><a href="https://intercut.it/products/belzona-1111-super-metal-1-kg-493?utm_source=google&utm_medium=cpc&utm_campaign=SEA%20%7C%20Dynamic&utm_id=23630895721&gad_source=1&gad_campaignid=23630895721&gbraid=0AAAABBQbj2_LDOCw6J0uC3611Bjaz_Uwx&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_IHwYSlLWCMMsFOxB4NAsU_0bqUHs0UVkWoDdtPJqUfh6JwU2rIWsxoC-TgQAvD_BwE">😎 Scopri il nuovo Belzona 1111 super metal</a></li>
+                <li><a href="https://aleausili.github.io/attacco-hacker-gazzetta/?v=67">😱 QUELLA VOLTA CHE DINKLEBERG HA SCOPERTO IL SUO PANO</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+
